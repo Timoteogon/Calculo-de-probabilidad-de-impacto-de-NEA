@@ -86,5 +86,5 @@ Otras librerías usadas: `numpy`, `matplotlib`, `spiceypy`, `requests`, `astropy
 - [JPL Sentry, 29075 (1950 DA)](https://cneos.jpl.nasa.gov/sentry/details.html#?des=29075) (probabilidad de impacto de referencia)
 ## Autor
  
-_Tu nombre_ · Universidad de Antioquia
+Mateo. C Gonzalez · Universidad de Antioquia
  
